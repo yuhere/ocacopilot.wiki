@@ -24,7 +24,7 @@ This extension registers [Oracle Code Assist](https://www.oracle.com/application
   4. On first use, complete sign-in in your browser.
   5. Enable models under `Oracle Code Assist`.
 
-![screenshot](https://github.com/user-attachments/assets/8076df6f-36cc-4bca-84c7-39888df40acc)
+![screenshot](https://github.com/yuhere/ocacopilot/blob/main/resources/demo.gif?raw=true)
 
 ## Extension Settings
 
